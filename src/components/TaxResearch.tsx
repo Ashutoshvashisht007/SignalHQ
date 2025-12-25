@@ -1,5 +1,3 @@
-import { useRef } from "react";
-import { motion, useMotionValueEvent, useScroll } from "motion/react"; // Use framer-motion or motion/react consistently
 import { Check } from "lucide-react";
 
 const featureData = [

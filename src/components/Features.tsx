@@ -62,7 +62,6 @@ const Features = () => {
               whileHover={{ y: -5 }}
               className={`group relative overflow-hidden rounded-3xl border border-slate-800 bg-slate-900/50 p-8 transition-all duration-300 ${card.border} ${card.gridClass} flex flex-col justify-between`}
             >
-              {/* Micro-interaction: Background Glow on Hover */}
               <div className="absolute inset-0 opacity-0 group-hover:opacity-10 transition-opacity bg-radial from-white/20 to-transparent pointer-events-none" />
               
               <div className="relative z-10">
@@ -79,7 +78,6 @@ const Features = () => {
                 <div className="flex items-center gap-1 text-sm font-medium text-slate-500 group-hover:text-white transition-colors cursor-pointer">
                   Learn more <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </div>
-                {/* Decorative element for bento feel */}
                 <div className="h-12 w-12 rounded-full border border-slate-800 group-hover:border-slate-700 transition-colors flex items-center justify-center">
                    <div className="h-1.5 w-1.5 rounded-full bg-slate-700 group-hover:bg-current" />
                 </div>

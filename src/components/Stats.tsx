@@ -2,20 +2,6 @@ import React, { useEffect, useRef } from 'react';
 import { motion, useMotionValue, useTransform, animate, useInView } from 'motion/react';
 import { taxQuestions } from '../data/constants';
 
-const Counter = ({ value, direction = "up" }: { value: number; direction?: "up" | "down" }) => {
-  const count = useMotionValue(0);
-  const rounded = useTransform(count, (latest) => Math.round(latest));
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true });
-
-  useEffect(() => {
-    if (inView) {
-      animate(count, value, { duration: 2, ease: "easeOut" });
-    }
-  }, [inView, value, count]);
-  return <motion.span ref={ref}>{rounded}</motion.span>;
-};
-
 const Stats: React.FC = () => {
   const timeSavedValue = useMotionValue(0);
   const revenueValue = useMotionValue(0);
