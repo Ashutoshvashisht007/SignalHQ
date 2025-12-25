@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+
+  /* extra safety for thumb/track */
+  .scrollbar-hide::-webkit-scrollbar-thumb {
+    background: transparent !important;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar-track {
+    background: transparent !important;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none !important;
+    /* IE/Edge */
+    scrollbar-width: none !important;
+    /* Firefox */
+  }
+}
