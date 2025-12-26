@@ -4,7 +4,7 @@ import { Sparkles } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
-    <section className="pt-32 pb-20 px-6 relative overflow-hidden">
+    <section className="pt-40 pb-30 px-10 relative overflow-hidden">
       <motion.div
         className="absolute inset-0 opacity-30"
         animate={{

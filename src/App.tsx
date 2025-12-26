@@ -8,13 +8,15 @@ import UseCases from './components/UseCases';
 import CTA from './components/CTA';
 import Footer from './components/Footer.tsx';
 import Video from './components/Video.tsx';
+import SmoothScroll from './components/SmoothScroll.tsx';
 
 
 const SignalsHQRedesign = () => {
   const cardsRef = useRef(null);
 
   return (
-    <div className="bg-linear-to-b from-slate-950 via-gray-950 to-slate-950 text-white min-h-screen overflow-x-hidden">
+    <SmoothScroll>
+    <div className="bg-linear-to-b from-slate-950 via-gray-950 to-slate-950 text-white min-h-screen">
       <Navigation />
       <Hero />
       <Video />
@@ -29,6 +31,7 @@ const SignalsHQRedesign = () => {
       <CTA />
       <Footer />
     </div>
+    </SmoothScroll>
   );
 };
 
